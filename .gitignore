@@ -39,3 +39,7 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# submission packages
+NHAI-Hackathon-Submission.zip
+*-Submission.zip
